@@ -1,4 +1,7 @@
 @echo off
-pwsh -NoProfile -ExecutionPolicy Bypass -File "%~dp0build.ps1"
-if errorlevel 1 (echo Build failed.) else (echo Done. Run play.bat to play.)
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0build.ps1"
+set result=%errorlevel%
+echo.
+if %result%==0 (echo Done. Double-click play.bat to play.) else (echo The build failed. The message above says why.)
 pause
+exit /b %result%

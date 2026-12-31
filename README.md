@@ -6,6 +6,14 @@ A native Windows remake of the 1993 DOS game by Kalisto, built with Godot 4.8. T
 
 All ten worlds are in: 181 levels with bonus rooms, the tower and the ending, saved games, music, and controller support with vibration.
 
+## Download and play
+
+**[Download FuryOfTheFurries.exe](https://github.com/martinmaskell/fury-of-the-furries/releases/download/v0.9.0/FuryOfTheFurries.exe)** (422 MB, 64-bit Windows 10 or 11), then double-click it. It's free, and there is nothing to install.
+
+Windows may say "Windows protected your PC", because the game isn't signed. Choose **More info**, then **Run anyway**.
+
+This is version 0.9, an early release: the whole game is there, but it hasn't been played by hand from start to finish. Please [report problems](https://github.com/martinmaskell/fury-of-the-furries/issues). All versions are on the [releases page](https://github.com/martinmaskell/fury-of-the-furries/releases).
+
 ## Screenshots
 
 | **Desert**<br>![Desert world](docs/screenshots/desert.jpg) | **Lagoon**<br>![Lagoon world](docs/screenshots/lagoon.jpg) | **Forest**<br>![Forest world](docs/screenshots/forest.jpg) |
@@ -13,18 +21,22 @@ All ten worlds are in: 181 levels with bonus rooms, the tower and the ending, sa
 | **Pyramid**<br>![Pyramid world](docs/screenshots/pyramid.jpg) | **Mountain**<br>![Mountain world](docs/screenshots/mountain.jpg) | **Factory**<br>![Factory world](docs/screenshots/factory.jpg) |
 | **Village**<br>![Village world](docs/screenshots/village.jpg) | **Castle**<br>![Castle world](docs/screenshots/castle.jpg) | **Machine**<br>![Machine world](docs/screenshots/machine.jpg) |
 
-## Build and play
+## Build it yourself
 
-1. Download **Godot 4.8 stable** for Windows and its **export templates** from [godotengine.org](https://godotengine.org/download/archive/4.8-stable/).
-2. Make the folder `tools/godot` (it isn't in Git, the files are too big) and put these four files in it. The last two are inside the export templates file (`.tpz`, an ordinary zip: rename it to `.zip` to open it):
-   - `Godot_v4.8-stable_win64.exe`
-   - `Godot_v4.8-stable_win64_console.exe`
-   - `windows_release_x86_64.exe`
-   - `windows_debug_x86_64.exe`
-3. Double-click `rebuild.bat`. It needs [PowerShell 7](https://aka.ms/powershell) and makes `build/FuryOfTheFurries.exe`.
-4. Double-click `play.bat`.
+Only needed if you want to change the game. You need a 64-bit Windows 10 or 11 PC, an internet connection the first time, and about 4 GB of free space. There is nothing to install first: no Node, no npm, no Godot.
 
-To change the game, open `game/project.godot` in Godot.
+1. **Get the project.** Click the green **Code** button at the top of this page, choose **Download ZIP**, and unzip it. Or, with Git:
+   ```
+   git clone https://github.com/martinmaskell/fury-of-the-furries.git
+   ```
+2. **Build it.** Double-click `rebuild.bat` in the project folder. The first time it downloads Godot 4.8 (1.4 GB) from Godot's official releases, checks it, and then builds the game. Later builds skip the download.
+3. **Play it.** When it says "Done", double-click `play.bat`.
+
+The finished game is one file, `build/FuryOfTheFurries.exe`. It runs by itself, so you can copy it anywhere.
+
+If Windows warns about running `rebuild.bat`, choose **More info**, then **Run anyway**. If the download is interrupted, run `rebuild.bat` again and it carries on.
+
+**To change the game,** run `rebuild.bat` once, then start `tools/godot/Godot_v4.8-stable_win64.exe` and open `game/project.godot` with it. After your changes, run `rebuild.bat` again.
 
 ## Controls
 
@@ -47,7 +59,7 @@ Yellow shoots fire, red bites, green swings on a rope, blue dives.
 | `game/` | The Godot project: scripts, art, music, level data, tests |
 | `tools/` | Scripts that prepare art and data, and that run the tests |
 | `docs/screenshots/` | The pictures on this page |
-| `build.ps1` | Makes the exe. `rebuild.bat` runs it with a double-click |
+| `build.ps1` | Downloads Godot if it's missing and makes the exe. `rebuild.bat` runs it with a double-click |
 | `play.bat` | Starts the exe |
 
 The main scripts in `game/scripts`: `game_sim.gd` has all the rules, `level_data.gd` reads a level, `level.gd` draws it, `scenes.gd` shows the pictures between levels, `menu.gd` is the menu, and `game.gd` has settings, saves, music and controllers.
@@ -90,5 +102,7 @@ The original 1993 files aren't in Git, and playing, building and changing the ga
 - Level 49: a loose block lies on the cracked floor over the exit. Moving it in normal play hasn't been tried.
 
 ## Made with
+
+Licences are in `THIRD-PARTY-LICENSES.txt`.
 
 [Godot](https://godotengine.org) (MIT), the Luckiest Guy font (`game/assets/fonts/LuckiestGuy-LICENSE.txt`) and, only as a tool for recording the music, Nuked OPL3 (LGPL, `tools/music/LICENSE`).
