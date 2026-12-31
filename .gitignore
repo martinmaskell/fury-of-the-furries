@@ -1,0 +1,15 @@
+# the original 1993 game, and the original program in two other forms: kept on this PC only
+source/
+tools/verify/fury_loaded.mem
+tools/verify/fury_disassembly.txt
+
+# made by the build
+build/
+game/.godot/
+
+# downloaded, see README.md
+tools/godot/
+
+# made by the tools
+tools/music/render.exe
+__pycache__/

@@ -1,0 +1,61 @@
+{
+ "scale": 6,
+ "items": [
+  {
+   "file": "back_0.png",
+   "x": 0,
+   "y": 56,
+   "w": 624,
+   "h": 152,
+   "layer": "back"
+  },
+  {
+   "file": "back_1.png",
+   "x": 624,
+   "y": 56,
+   "w": 624,
+   "h": 152,
+   "layer": "back"
+  },
+  {
+   "file": "terrain_0.png",
+   "x": 0,
+   "y": 56,
+   "w": 624,
+   "h": 152,
+   "layer": "terrain"
+  },
+  {
+   "file": "terrain_1.png",
+   "x": 624,
+   "y": 56,
+   "w": 624,
+   "h": 152,
+   "layer": "terrain"
+  },
+  {
+   "file": "front_palm_trunk.png",
+   "x": 28,
+   "y": 126,
+   "w": 22,
+   "h": 20,
+   "layer": "front"
+  },
+  {
+   "file": "front_bush_0.png",
+   "x": 150,
+   "y": 148,
+   "w": 36,
+   "h": 30,
+   "layer": "front"
+  },
+  {
+   "file": "front_bush_1.png",
+   "x": 182,
+   "y": 148,
+   "w": 36,
+   "h": 30,
+   "layer": "front"
+  }
+ ]
+}
