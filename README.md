@@ -1,8 +1,17 @@
 # Fury of the Furries
 
+![The title screen: four angry Furries in front of a volcano](docs/screenshots/title.jpg)
+
 A native Windows remake of the 1993 DOS game by Kalisto, built with Godot 4.8. The rules (movement, collision, enemies, water, the rope) are ported from the original program; the art is redrawn, and the screen is widescreen.
 
 All ten worlds are in: 181 levels with bonus rooms, the tower and the ending, saved games, music, and controller support with vibration.
+
+## Screenshots
+
+| **Desert**<br>![Desert world](docs/screenshots/desert.jpg) | **Lagoon**<br>![Lagoon world](docs/screenshots/lagoon.jpg) | **Forest**<br>![Forest world](docs/screenshots/forest.jpg) |
+|---|---|---|
+| **Pyramid**<br>![Pyramid world](docs/screenshots/pyramid.jpg) | **Mountain**<br>![Mountain world](docs/screenshots/mountain.jpg) | **Factory**<br>![Factory world](docs/screenshots/factory.jpg) |
+| **Village**<br>![Village world](docs/screenshots/village.jpg) | **Castle**<br>![Castle world](docs/screenshots/castle.jpg) | **Machine**<br>![Machine world](docs/screenshots/machine.jpg) |
 
 ## Build and play
 
@@ -37,6 +46,7 @@ Yellow shoots fire, red bites, green swings on a rope, blue dives.
 |---|---|
 | `game/` | The Godot project: scripts, art, music, level data, tests |
 | `tools/` | Scripts that prepare art and data, and that run the tests |
+| `docs/screenshots/` | The pictures on this page |
 | `build.ps1` | Makes the exe. `rebuild.bat` runs it with a double-click |
 | `play.bat` | Starts the exe |
 
